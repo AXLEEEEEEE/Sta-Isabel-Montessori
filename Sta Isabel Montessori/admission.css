@@ -1,0 +1,500 @@
+ body {
+      font-family: 'Segoe UI', sans-serif;
+      color: #333;
+    }
+
+     /* ===== NAVBAR ===== */
+.navbar {
+  background: linear-gradient(90deg, #800000, #a00000);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  padding: 0.6rem 1rem;
+}
+
+.navbar-brand img.nav-logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  margin-right: 10px;
+  border: 2px solid #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar-brand img.nav-logo:hover {
+  transform: rotate(6deg) scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 221, 0, 0.6);
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  margin: 0 6px;
+  color: #fff !important;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffdd00 !important;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-nav .nav-link.active {
+  background: #ffdd00;
+  color: #800000 !important;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-weight: 600;
+}
+
+/* ===== DROPDOWN MENU ===== */
+.dropdown-menu {
+  background: #fff;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  padding: 10px 0;
+  animation: dropdownFade 0.25s ease-in-out;
+}
+
+.dropdown-menu .dropdown-item {
+  font-weight: 500;
+  color: #800000;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background: #ffdd00;
+  color: #800000;
+}
+
+/* Dropdown fade-in animation */
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+    .navbar-nav .nav-link.active {
+      background: #ffdd00;
+      color: #800000 !important;
+      border-radius: 20px;
+      padding: 8px 16px;
+    }
+
+
+ /* ===== HERO BANNER ===== */
+.hero {
+  position: relative;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: url("image/background.jpg") no-repeat center center/cover;
+  filter: blur(2px);       /* slight blur lang */
+  transform: scale(1.05);  /* para walang putol sa gilid */
+  z-index: 0;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 50, 0.35); /* subtle dark overlay */
+  z-index: 1;
+}
+
+.hero h1 {
+  position: relative;
+  font-size: 3.5rem;
+  font-weight: 700;
+  font-family: "Georgia", serif;
+  color: #ffdd00; /* Gold */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+  z-index: 2;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  position: relative;
+  font-size: 1.2rem;
+  color: #fff;
+  z-index: 2;
+  margin-bottom: 25px;
+}
+
+.hero .btn {
+  position: relative;
+  padding: 10px 24px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: #ffdd00;
+  color: #800000;
+  border-radius: 8px;
+  border: none;
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+
+.hero .btn:hover {
+  background: #e6c200;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero {
+    height: 70vh;
+    padding: 0 20px;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
+
+ /* ===== ADMISSION REQUIREMENTS ===== */
+.admission-req {
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.admission-req .section-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #800000;
+  text-transform: uppercase;
+}
+
+.flip-card {
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Front */
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  backface-visibility: hidden;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Front Design */
+.flip-card-front {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.flip-card-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.flip-card-front h4 {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(128,0,0,0.85);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 1.1rem;
+}
+
+/* Back Design */
+.flip-card-back {
+  background: #800000;
+  color: #fff;
+  transform: rotateY(180deg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.flip-card-back h5 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #ffdd00;
+}
+
+.flip-card-back ul {
+  list-style: none;
+  padding: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.flip-card-back ul li::before {
+  content: "✔ ";
+  color: #ffdd00;
+}
+
+/* ===== IMPORTANT REMINDERS SECTION ===== */
+.reminders-section {
+  background: #f9f9f9;
+}
+
+.reminders-section .section-title {
+  font-size: 32px;
+  font-weight: bold;
+  font-family: "Georgia", serif;
+  color: #800000;
+  text-transform: uppercase;
+}
+
+.reminder-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reminder-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.reminder-card h4 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #4b2c20;
+}
+
+.reminder-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+ 
+.online-application {
+  background: #f9f9f9;
+  padding: 80px 0;
+}
+
+.online-application .section-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #800000;
+  text-transform: uppercase;
+}
+
+.step-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.step-icon {
+  font-size: 40px;
+  color: #800000;
+  margin-bottom: 20px;
+}
+
+.step-card h5 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.step-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .step-card {
+    margin-bottom: 20px;
+  }
+}
+
+.admission-form-section {
+  background: #fff;
+  padding: 80px 0;
+}
+
+.admission-form-section .section-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #800000;
+  text-transform: uppercase;
+}
+
+.admission-form {
+  background: #f9f9f9;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  max-width: 900px;
+}
+
+.admission-form .form-label {
+  font-weight: bold;
+  color: #333;
+}
+
+.admission-form .form-control,
+.admission-form .form-select {
+  border-radius: 10px;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+}
+
+.admission-form .submit-btn {
+  background: #800000;
+  color: #fff;
+  font-size: 16px;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.admission-form .submit-btn:hover {
+  background: #a00000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admission-form {
+    padding: 30px 20px;
+  }
+}
+/* ===== FOOTER ===== */
+.footer {
+  background: #800000;
+  color: white;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.footer-logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+  margin-bottom: 10px;
+}
+
+.footer h5 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+  margin-right: 10px;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Logos row for School, DepEd, Bagong Pilipinas */
+.footer-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.footer-logos img {
+  height: 100px;
+  width: 100px;
+  object-fit: cover;
+  border-radius: 90%; /* optional circular */
+}
+
+/* Social media icon */
+.footer i.fab {
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.footer hr {
+  border-color: rgba(255,255,255,0.25);
+  margin: 20px 0;
+}
+
+.footer p {
+  margin-bottom: 8px;
+  color: white;
+}
+
+/* ===== RESPONSIVE MEDIA QUERIES ===== */
+@media (max-width: 992px) {
+  .hero h1 { font-size: 2.5rem; }
+  .hero p { font-size: 1.1rem; }
+}
+
+@media (max-width: 768px) {
+  .hero { height: 70vh; }
+  .hero h1 { font-size: 2rem; }
+  .hero p { font-size: 1rem; }
+  .flip-card-inner { height: 280px; }
+  .step-card { padding: 25px 15px; }
+}
+
+@media (max-width: 576px) {
+  .hero h1 { font-size: 1.7rem; }
+  .hero p { font-size: 0.9rem; }
+  .admission-form { padding: 30px 15px; }
+  .flip-card-inner { height: 260px; }
+}

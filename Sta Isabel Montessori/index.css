@@ -1,0 +1,679 @@
+ /* ===== GENERAL ===== */
+    body {
+      font-family: 'Segoe UI', 'Poppins', sans-serif;
+      line-height: 1.6;
+      color: #2c2c2c;
+    }
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: linear-gradient(90deg, #800000, #a00000);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  padding: 0.6rem 1rem;
+}
+
+.navbar-brand img.nav-logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  margin-right: 10px;
+  border: 2px solid #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar-brand img.nav-logo:hover {
+  transform: rotate(6deg) scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 221, 0, 0.6);
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  margin: 0 6px;
+  color: #fff !important;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffdd00 !important;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-nav .nav-link.active {
+  background: #ffdd00;
+  color: #800000 !important;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-weight: 600;
+}
+
+/* ===== DROPDOWN MENU ===== */
+.dropdown-menu {
+  background: #fff;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  padding: 10px 0;
+  animation: dropdownFade 0.25s ease-in-out;
+}
+
+.dropdown-menu .dropdown-item {
+  font-weight: 500;
+  color: #800000;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background: #ffdd00;
+  color: #800000;
+}
+
+/* Dropdown fade-in animation */
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+    .navbar-nav .nav-link.active {
+      background: #ffdd00;
+      color: #800000 !important;
+      border-radius: 20px;
+      padding: 8px 16px;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      background: url('image/background.jpg') center/cover no-repeat;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+    .hero .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    }
+    .hero p {
+      font-size: 1.25rem;
+      margin: 15px 0;
+    }
+    .hero a.btn {
+      margin-top: 20px;
+      padding: 14px 36px;
+      border-radius: 40px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+    .hero a.btn:hover {
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    }
+
+    /* ===== WELCOME ===== */
+    .welcome-logo {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #800000;
+    }
+    .welcome-title {
+      font-weight: 700;
+      color: #800000;
+    }
+    .welcome-subtitle {
+      color: #555;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    /* ===== SECTION TITLES ===== */
+    .section-title {
+      font-weight: 700;
+      color: #800000;
+    }
+
+    /* ===== QUICK LINKS ===== */
+    .quick-card {
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .quick-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    }
+    .quick-card h5 {
+      font-weight: 600;
+      color: #800000;
+    }
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #800000;
+  color: white;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.footer-logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+  margin-bottom: 10px;
+}
+
+.footer h5 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+  margin-right: 10px;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Logos row for School, DepEd, Bagong Pilipinas */
+.footer-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.footer-logos img {
+  height: 100px;
+  width: 100px;
+  object-fit: cover;
+  border-radius: 90%; /* optional circular */
+}
+
+/* Social media icon */
+.footer i.fab {
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.footer hr {
+  border-color: rgba(255,255,255,0.25);
+  margin: 20px 0;
+}
+
+.footer p {
+  margin-bottom: 8px;
+  color: white;
+}
+
+/* Responsive: logos stacked on small screens */
+@media (max-width: 576px) {
+  .footer-logos {
+    flex-direction: column;
+  }
+}
+
+
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.2rem; }
+      .hero p { font-size: 1rem; }
+      .welcome-logo { width: 120px; height: 120px; }
+    }
+    @media (max-width: 576px) {
+      .hero h1 { font-size: 1.8rem; }
+      .hero p { font-size: 0.95rem; }
+    }
+
+    /* AFFILIATES SLIDESHOW */
+.affiliates {
+  background: #f9f9f9;
+}
+.affiliate-logo {
+  max-height: 120px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+.affiliate-logo:hover {
+  transform: scale(1.05);
+}
+
+/* ===== AT A GLANCE SECTION ===== */
+.glance-section {
+  background: none; /* No background color */
+  color: #333;
+  padding: 60px 20px;
+}
+
+.glance-section .section-title {
+  font-weight: 700;
+  color: #800000; /* Maroon text */
+  font-size: 2rem;
+  text-transform: uppercase;
+}
+
+.glance-section .section-title span {
+  color: #800000;
+}
+
+.glance-item {
+  padding: 20px 15px;
+  text-align: center;
+}
+
+.glance-item i {
+  font-size: 50px;
+  margin-bottom: 15px;
+  color: #800000; /* Maroon icons */
+}
+
+.glance-item h3 {
+  font-size: 26px;
+  font-weight: bold;
+  color: #800000; /* Maroon numbers */
+  margin-bottom: 8px;
+}
+
+.glance-item p {
+  font-size: 15px;
+  margin: 0;
+  color: #555; /* Neutral gray text */
+}
+
+ /* ===== SHS ACADEMIC TRACK ===== */
+.shs-track .track-card {
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+}
+
+.shs-track .track-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(128, 0, 0, 0.2);
+}
+
+.shs-track .card-title {
+  color: #800000;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+.shs-track .card-text {
+  color: #4d0000;
+  font-size: 0.95rem;
+}
+
+ /* ===== ACTIVITIES SECTION ===== */
+.activities {
+  color: #4d0000;
+}
+
+.activities h5 {
+  color: #800000;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.activities p {
+  color: #4d0000;
+}
+
+/* ===== CARD STYLE ===== */
+.activity-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding-bottom: 15px;
+}
+
+.activity-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.activity-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+ /* ===== ACHIEVEMENTS SECTION ===== */
+.achievements {
+  color: #4d0000;
+}
+
+.achievements .section-title {
+  color: #800000;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.achievement-item {
+  padding: 20px;
+}
+
+.achievement-icon {
+  font-size: 3rem;
+  color: #800000;
+  margin-bottom: 10px;
+}
+
+.achievements h3 {
+  font-size: 2rem;
+  color: #800000;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.achievements p {
+  font-weight: 500;
+  color: #4d0000;
+}
+
+/* ===== ALUMNI SECTION ===== */
+.alumni {
+  color: #4d0000;
+}
+.alumni img {
+  border: 4px solid #800000;
+  padding: 2px;
+}
+.alumni h6 {
+  color: #800000;
+  margin-top: 0.5rem;
+}
+.alumni p {
+  color: #4d0000;
+  font-size: 0.9rem;
+}
+
+/* ===== FACILITIES SECTION ===== */
+.facilities img {
+  border: 3px solid #800000;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.facilities img:hover {
+  transform: scale(1.05);
+}
+.facilities p {
+  margin-top: 0.5rem;
+  color: #800000;
+  font-weight: 500;
+}
+
+ /* ===== GOOGLE MAPS SECTION ===== */
+.maps h2 {
+  color: #800000;
+  margin-bottom: 30px;
+}
+
+.maps .ratio {
+  max-width: 900px;   /* limit the width */
+  margin: 0 auto;     /* center horizontally */
+  height: 450px;      /* set a comfortable height */
+}
+
+.maps iframe {
+  border: 3px solid #800000;
+  border-radius: 12px;
+  width: 100%;
+  height: 100%;
+}
+
+ /* ===== RECENT NEWS & EVENTS SECTION ===== */
+.news-events {
+   
+  padding: 60px 20px;
+  color: #800000;
+}
+
+.news-events .section-title {
+  font-weight: 700;
+  color: #800000;
+  margin-bottom: 40px;
+}
+
+/* Carousel container with box */
+.news-carousel {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  padding-bottom: 20px;
+  box-sizing: border-box;
+}
+
+/* Carousel inner wrapper */
+.news-carousel-inner {
+  display: inline-flex;
+  gap: 20px;
+  animation: scrollNews 20s linear infinite;
+}
+
+/* Each card */
+.news-carousel-inner .card {
+  min-width: 300px;
+  border-radius: 12px;
+  background: #fff;
+  flex: 0 0 auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.news-carousel-inner .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(128,0,0,0.2);
+}
+
+.news-events .card-title {
+  color: #800000;
+  font-weight: 600;
+}
+.news-events p {
+  color: #4d0000;
+}
+
+.news-events .card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Auto scroll animation */
+@keyframes scrollNews {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+
+ /* ===== STA ISABEL MARCH SONG ===== */
+.school-song {
+  background-color: #ffffff; /* White box */
+  border-radius: 12px;       /* Rounded corners */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* Soft shadow */
+  color: #800000;            /* Maroon text */
+  text-align: center;
+  padding: 40px 20px;
+  margin: 20px auto;
+  max-width: 900px;          /* Centered and limited width */
+}
+
+.school-song h2 {
+  color: #800000;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+ 
+/* ===== FAQ SECTION ===== */
+.faq {
+  background-color: #f8f5f0; /* Light background */
+  color: #4d0000;
+}
+
+.faq .section-title {
+  color: #800000;
+  font-weight: 700;
+}
+
+.faq .accordion-button {
+  background-color: #fff;
+  color: #4d0000;
+  font-weight: 600;
+  border: 2px solid #800000;
+  border-radius: 8px;
+  transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+}
+
+.faq .accordion-button:hover {
+  background-color: #800000;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(128,0,0,0.2);
+}
+
+.faq .accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgba(128,0,0,0.25);
+}
+
+.faq .accordion-button:not(.collapsed) {
+  background-color: #800000;
+  color: #fff;
+}
+
+.faq .accordion-body {
+  background-color: #fff8f0;
+  color: #4d0000;
+  font-weight: 500;
+  border-top: 1px solid #e0cfcf;
+  border-radius: 0 0 8px 8px;
+}
+
+.faq .accordion-item {
+  margin-bottom: 1rem;
+  border: none; /* Remove default border */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* ===== PRODIGY COURSES ===== */
+.prodigy-courses {
+  
+  padding: 50px 0;
+  text-align: center;
+}
+
+.prodigy-courses .header h1 {
+  color: #800000;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.prodigy-courses .partner p {
+  font-size: 1.2rem;
+  color: #4d0000;
+  font-weight: 500;
+}
+
+.prodigy-courses .title h2 {
+  color: #800000;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.prodigy-courses .subtitle h4 {
+  color: #800000;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.prodigy-courses .courses {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.prodigy-courses .course-card {
+  background: #fff;
+  border: 2px solid #800000;
+  border-radius: 12px;
+  width: 140px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.prodigy-courses .course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(128, 0, 0, 0.3);
+}
+
+.prodigy-courses .course-icon {
+  font-size: 2rem;
+  color: #800000;
+  margin-bottom: 10px;
+}
+
+.prodigy-courses .course-card p {
+  color: #4d0000;
+  font-weight: 500;
+  margin: 0;
+}
+
+.prodigy-courses .enroll button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  font-weight: 700;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Affiliates Section */
+.affiliate-box {
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.affiliate-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.affiliate-logo {
+  max-width: 120px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
